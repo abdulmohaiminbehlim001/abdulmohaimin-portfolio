@@ -1,0 +1,8 @@
+PORTFOLIO FILES - Abdul Mohaimin Behlim
+=======================================
+1. Copy ALL files from this zip into your "frontend" folder and choose "Replace" when asked.
+   (Make sure the hidden file ".env" is copied too.)
+2. Optional cleanup: delete src/App.css and the src/assets folder (no longer used).
+3. In the terminal (inside the frontend folder):  npm run dev
+4. Open src/config/site.js and fill in your email, WhatsApp, LinkedIn, GitHub and Formspree link.
+5. Put Ziva Pari screenshots in public/images/ (names are listed in the chat message).
