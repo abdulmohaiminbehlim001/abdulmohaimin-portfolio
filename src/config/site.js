@@ -29,7 +29,7 @@ export const site = {
   githubBrand: 'https://github.com/behliminnovations',
 
   // Form endpoint from formspree.io, for example https://formspree.io/f/abcdwxyz
-  formspreeEndpoint: 'https://formspree.io/f/xqpqvobz',
+  formspreeEndpoint: 'https://formspree.io/f/mgayoaab',
 }
 
 // True only when a value has really been filled in.
