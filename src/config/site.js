@@ -15,7 +15,7 @@ export const site = {
   siteUrl: String(import.meta.env.VITE_SITE_URL || '').replace(/\/$/, ''),
 
   // Professional email address clients will write to.
-  email: 'abdulmohaiminbehlim@gmail.com',
+  email: 'abdulmohaimin.me@gmail.com',
 
   // WhatsApp number: digits only, with country code, no + or spaces.
   // Example for Pakistan: 923001234567
